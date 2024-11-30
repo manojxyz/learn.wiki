@@ -9,3 +9,5 @@ int foo()
 }
 
 #endif
+
+#pragma once
